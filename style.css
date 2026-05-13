@@ -100,54 +100,66 @@
     display: none;
 }
 /* --- RESPONSIVE DESIGN --- */
+/* --- Base para el botón hamburguesa --- */
+.hamburger {
+    display: none; /* Oculto en escritorio */
+    cursor: pointer;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 30px;
+    height: 21px;
+    z-index: 1100;
+    position: relative;
+}
 
-/* Tablet y Celular (Max-width: 768px) */
+.hamburger span {
+    display: block;
+    width: 100%;
+    height: 3px;
+    background-color: #000000; /* Asegúrate que sea negro para resaltar */
+    border-radius: 10px;
+    transition: all 0.3s ease-in-out;
+}
+
+/* --- Ajustes Responsive (Móvil) --- */
 @media (max-width: 768px) {
     .hamburger {
-        display: block; /* Aparece el icono */
-        cursor: pointer;
+        display: flex; /* Aparece en móviles */
     }
 
-    /* Dibujamos las 3 líneas del menú hamburguesa */
-    .hamburger span {
-        display: block;
-        width: 25px;
-        height: 3px;
-        background: var(--text-light);
-        margin: 5px 0;
-        transition: 0.3s;
+    .menu-toggle {
+        display: none; /* El checkbox real siempre se oculta visualmente */
     }
-    /* Menú lateral oculto por defecto */
+
     .nav-links {
         position: fixed;
-        right: -100%; /* Fuera de pantalla */
-        top: 70px;
-        flex-direction: column;
-        background-color: var(--primary-color);
+        right: -100%; /* Empieza fuera de la pantalla */
+        top: 0;
         width: 100%;
-        text-align: center;
-        transition: 0.4s;
-        height: calc(100vh - 70px);
+        height: 100vh;
+        background: #ffffff;
+        flex-direction: column;
+        justify-content: space-evenly;
+        align-items: center;
+        transition: 0.4s ease;
+        z-index: 1000;
+        font-size: 35px;
     }
 
-    .nav-links li {
-        margin: 20px 0;
-    }
-
-    /* Lógica para mostrar el menú al hacer clic (sin JavaScript) */
-    .menu-toggle:checked ~ .nav-links {
+    /* Cuando el checkbox está marcado, movemos el menú */
+    #menu-toggle:checked ~ .nav-links {
         right: 0;
     }
 
-    /* Animación del icono hamburguesa al abrir */
-    .menu-toggle:checked ~ .hamburger span:nth-child(1) {
-        transform: rotate(45deg) translate(5px, 6px);
+    /* Animación del icono a una 'X' al abrirse */
+    #menu-toggle:checked ~ .hamburger span:nth-child(1) {
+        transform: translateY(9px) rotate(45deg);
     }
-    .menu-toggle:checked ~ .hamburger span:nth-child(2) {
+    #menu-toggle:checked ~ .hamburger span:nth-child(2) {
         opacity: 0;
     }
-    .menu-toggle:checked ~ .hamburger span:nth-child(3) {
-        transform: rotate(-45deg) translate(5px, -6px);
+    #menu-toggle:checked ~ .hamburger span:nth-child(3) {
+        transform: translateY(-9px) rotate(-45deg);
     }
 }
 .hero {
@@ -254,7 +266,7 @@
 @media (max-width: 1024px) {
     .hero {
         flex-direction: column; /* Apila el texto arriba y la imagen abajo */
-        padding: 60px 5%;
+        padding: 130px 5%;
         text-align: center;
     }
 
@@ -362,7 +374,7 @@
 }
 
 .about-content h2 {
-    font-size: 48px;
+    font-size: 35px;
     font-weight: 800;
     line-height: 1.1;
     margin: 20px 0;
@@ -830,8 +842,9 @@
 
     .testimonial-card {
         border-right: none;
-        border-bottom: 1px solid #333;
+        border-bottom: 3px solid #333;
         padding: 40px 20px;
+        margin-bottom: 20px;
     }
     
     .testimonial-card:first-child {
@@ -1010,6 +1023,11 @@
         border-right: none;
         border-bottom: 1px solid #eee;
         padding: 40px 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: justify;
     }
 
     .define-card:last-child {
@@ -1192,7 +1210,34 @@
     text-decoration: none; 
 }
 
+.ft1{ 
+    box-shadow: 0px 0px 20px 5px rgba(255, 0, 0, 0.436);
+    }
+.ft2{  
+    box-shadow: 0px 0px 20px 5px rgba(0, 64, 255, 0.607);
+    }
+.ft3{  
+    box-shadow: 0px 0px 20px 5px rgb(83, 83, 83);
+    }
+.ft4{ 
+    box-shadow: 0px 0px 20px 5px rgb(190, 108, 0);
+    }
+.ft5{
+    box-shadow: 0px 0px 20px 5px rgba(251, 0, 255, 0.436);
+    }
+.ft6{ 
+    box-shadow: 0px 0px 20px 10px rgb(255, 255, 255);
+    }
+.ft7{  
+    box-shadow: 0px 0px 50px 5px rgba(214, 203, 203, 0.655);
+}
+.ft8{ 
+    box-shadow: 0px 0px 20px 5px rgba(9, 230, 255, 0.664);
+    }
 .ft9{  
+    box-shadow: 0px 0px 20px 5px rgba(0, 255, 30, 0.372);
+}
+.ft10{  
     box-shadow: 0px 0px 50px 5px rgb(54, 248, 210, 0.664);
 }
 
@@ -1273,4 +1318,117 @@
     .client-logo-highlight {
         height: 40px;
     }
+}
+
+
+/* Whatsapp flotante */
+/* Contenedor principal */
+.whatsapp-float {
+    position: fixed;
+    width: 60px;
+    height: 60px;
+    bottom: 40px;
+    right: 40px;
+    background-color: #25d366; /* Verde oficial de WhatsApp */
+    color: #FFF;
+    border-radius: 50px;
+    text-align: center;
+    font-size: 35px;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.3);
+    z-index: 2000; /* Para que esté por encima de todo */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+/* Opción Estética JARL (Blanco y Negro) */
+.whatsapp-float {
+    background-color: #000; 
+    border: 1px solid #333;
+}
+.whatsapp-float:hover {
+    background-color: #25d366; /* Solo se vuelve verde al pasar el cursor */
+}
+
+/* --- Ajuste para Móviles --- */
+@media (max-width: 768px) {
+    .whatsapp-float {
+        width: 50px;
+        height: 50px;
+        bottom: 20px;
+        right: 20px;
+        font-size: 28px;
+    }
+}
+.whatsapp-widget {
+    position: fixed;
+    bottom: 40px;
+    right: 40px;
+    display: flex;
+    align-items: center;
+    z-index: 2000;
+}
+
+/* Globo de mensaje */
+.whatsapp-message {
+    background-color: #fff;
+    padding: 15px 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    margin-right: 15px;
+    position: relative;
+    max-width: 200px;
+    border: 1px solid #eee;
+    animation: fadeInRight 0.5s ease-out;
+}
+
+.whatsapp-message p {
+    margin: 0;
+    font-size: 14px;
+    color: #333;
+    line-height: 1.4;
+    font-weight: 500;
+}
+
+/* Botón de cerrar (la X) */
+.close-wa {
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    background: #000;
+    color: #fff;
+    border: none;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    font-size: 14px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Triángulo del globo */
+.whatsapp-message::after {
+    content: '';
+    position: absolute;
+    right: -10px;
+    top: 50%;
+    transform: translateY(-50%);
+    border-top: 10px solid transparent;
+    border-bottom: 10px solid transparent;
+    border-left: 10px solid #fff;
+}
+
+/* Animación de entrada */
+@keyframes fadeInRight {
+    from { opacity: 0; transform: translateX(20px); }
+    to { opacity: 1; transform: translateX(0); }
+}
+
+/* Ajustes Responsive */
+@media (max-width: 768px) {
+    .whatsapp-widget { bottom: 20px; right: 20px; }
+    .whatsapp-message { display: none; } /* Ocultar mensaje en móviles para no tapar contenido */
 }

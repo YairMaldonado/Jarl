@@ -19,6 +19,7 @@
 
             <!-- Checkbox para el menú móvil (Sin JS) -->
             <input type="checkbox" id="menu-toggle" class="menu-toggle">
+
             <label for="menu-toggle" class="hamburger">
                 <span></span>
                 <span></span>
@@ -28,11 +29,11 @@
             <!-- Enlaces de navegación -->
             <ul class="nav-links">
                 <li><a href="#">Inicio</a></li>
-                <li><a href="#">Servicios</a></li>
-                <li><a href="#">Nosotros</a></li>
-                <li><a href="#">Novedades</a></li>
-                <li><a href="#">Contacto</a></li>
-                <li><a href="#" class="btn-hablemos">Hablemos</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#novedades">Novedades</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+                <li><a target="_blank" href="https://api.whatsapp.com/send?phone=5541771477&text=Buen día, me gustaría saber más acerca de sus servicios. Me gustaría agendar una cita." class="btn-hablemos">Hablemos</a></li>
             </ul>
         </div>
     </nav>
@@ -45,8 +46,8 @@
                 negocio con precisión y compromiso.</p>
 
             <div class="hero-btns">
-                <a href="#" class="btn-primary">Agenda tu consulta</a>
-                <a href="#" class="btn-secondary">Explorar servicios</a>
+                <a target="_blank" href="https://api.whatsapp.com/send?phone=5541771477&text=Buen día, me gustaría saber más acerca de sus servicios. Me gustaría agendar una cita." class="btn-primary">Agenda tu consulta</a>
+                <a href="#servicios" class="btn-secondary">Explorar servicios</a>
             </div>
         </div>
 
@@ -108,7 +109,7 @@
         </div>
     </section>
 
-    <section class="news-section">
+    <section class="news-section" id="novedades">
         <div class="news-header">
             <div class="header-left">
                 <span class="sub-title">PULSO DE INTELIGENCIA</span>
@@ -204,7 +205,7 @@
     </script>
 
 
-    <section class="disciplines-section">
+    <section class="disciplines-section" id="servicios">
         <div class="disciplines-header">
             <span class="sub-title">PILARES DE SERVICIO</span>
             <h2>Tres disciplinas. <br> <span class="text-gray">Una sola visión.</span></h2>
@@ -402,7 +403,7 @@
         </div>
     </section>
 
-    <section class="about-us">
+    <section class="about-us" id="nosotros">
         <div class="about-us-container">
             <div class="about-us-text">
                 <span class="sub-title">CONÓCENOS</span>
@@ -463,7 +464,7 @@
         </div>
     </section>
 
-    <section class="contact-section">
+    <section class="contact-section" id="contacto">
         <div class="contact-container">
             <div class="contact-info">
                 <span class="sub-title">SOLICITUD DE CONSULTA</span>
@@ -602,46 +603,74 @@
             <div class="footer-links">
                 <h4>EMPRESA</h4>
                 <ul>
-                    <li><a href="#">Nosotros</a></li>
-                    <li><a href="#">Novedades</a></li>
-                    <li><a href="#">Contacto</a></li>
+                    <li><a href="#nosotros">Nosotros</a></li>
+                    <li><a href="#novedades">Novedades</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
                 </ul>
             </div>
 
             <div class="footer-links">
                 <h4>LEGAL</h4>
                 <ul>
-                    <li><a href="#">Aviso de privacidad</a></li>
-                    <li><a href="#">Términos y condiciones</a></li>
+                    <li><a href="docs/Política de privacidad.pdf">Aviso de privacidad</a></li>
+                    <!-- <li><a href="#">Términos y condiciones</a></li> -->
                 </ul>
             </div>
         </div>
         <div class="clients-section">
             <div class="clients-container">
                 <div class="clients-grid">
-                    <a href=""><img src="Img/B1.webp" alt="Urban" class="client-logo"></a>
-                    <a href=""><img src="Img/B2.webp" alt="CEMSA" class="client-logo"></a>
-                    <a href=""><img src="Img/B3.webp" alt="jarl" class="client-logo"></a>
-                    <a href=""><img src="Img/B4.webp" alt="Nazareos IAP" class="client-logo"></a>
-                    <a href=""><img src="Img/B5.webp" alt="Gens Solutions" class="client-logo"></a>
-                    <a href=""><img src="Img/GC22.webp" alt="Grupo CEMSA" class="client-logo-highlight"></a>
-                    <a href=""><img src="Img/B6.webp" alt="EPP" class="client-logo"></a>
-                    <a href=""><img src="Img/B8.webp" alt="Kumon" class="client-logo"></a>
-                    <a href=""><img src="Img/B7.webp" alt="Spacioss" class="client-logo"></a>
-                    <a href=""><img src="Img/B13.png" alt="Spacioss" class="client-logo ft9"></a>
+                    <a href="https://www.facebook.com/TiendasUrbanCoatings"><img src="Img/B1.webp" alt="Urban" class="client-logo ft1"></a>
+                    <a href="https://www.facebook.com/CEMSARecubrimientos?mibextid=ZbWKwL"><img src="Img/B2.webp" alt="CEMSA" class="client-logo ft2"></a>
+                    <a href="https://www.facebook.com/jarlserv?mibextid=ZbWKwL"><img src="Img/B3.webp" alt="Jarl" class="client-logo ft3"></a>
+                    <a href="https://www.facebook.com/nazareosiap/?mibextid=ZbWKwL"><img src="Img/B4.webp" alt="Nazareos IAP" class="client-logo ft4"></a>
+                    <a href="https://www.facebook.com/nazareosac1"><img src="Img/B5.webp" alt="Gens Solutions" class="client-logo ft5"></a>
+                    <a href="https://www.cemsamx.com/G.html"><img src="Img/GC22.webp" alt="Grupo CEMSA" class="client-logo-highlight ft6"></a>
+                    <a href="https://www.facebook.com/people/EC-Gens-Solutions/100068549594726/"><img src="Img/B3.png" alt="EPP" class="client-logo ft7"></a>
+                    <a href="https://www.facebook.com/KumonSanJuanTultepecEdomex"><img src="Img/B8.webp" alt="Kumon" class="client-logo ft8"></a>
+                    <a href="https://www.facebook.com/people/EPP/100088719123320/"><img src="Img/B7.webp" alt="EPP" class="client-logo ft9"></a>
+                    <a href="https://www.facebook.com/profile.php?id=61572248146579"><img src="Img/B13.png" alt="Spacioss" class="client-logo ft10"></a>
                 </div>
             </div>
         </div>
         <div class="footer-bottom">
-            <p>Powered by: Ing.Yair Emmanuel Maldonado Salas <br> &copy; 2026 JARL SERVICIOS INTEGRALES. TODOS LOS DERECHOS RESERVADOS.</p>
+            <p>Powered by: Ing.Yair Emmanuel Maldonado Salas <br> &copy; 2026 JARL SERVICIOS INTEGRALES. TODOS LOS
+                DERECHOS RESERVADOS.</p>
             <div class="footer-social">
-                <a href="#"><i class='fab fa-facebook-f'></i></a>
-                <a href="#"><i class='fab fa-instagram'></i></a>
-                <a href="#"><i class='fab fa-whatsapp'></i></a>
-                <a href="#"><i class="fa-solid fa-envelope"></i></a>
+                <a target="_blank" href="https://www.facebook.com/jarlserv?mibextid=ZbWKwL"><i class='fab fa-facebook-f'></i></a>
+                <a target="_blank" href="https://www.instagram.com/jarl_servicios_integrales_s.c/"><i class='fab fa-instagram'></i></a>
+                <a target="_blank" href="https://api.whatsapp.com/send?phone=5541771477&text=Buen día, me gustaría saber más acerca de sus servicios. Me gustaría agendar una cita."><i class='fab fa-whatsapp'></i></a>
+                <a target="_blank" href="mailto:contacto@jarl.com.mx"><i class="fa-solid fa-envelope"></i></a>
             </div>
         </div>
     </footer>
+
+    <a href="https://api.whatsapp.com/send?phone=5541771477&text=Buen día, me gustaría saber más acerca de sus servicios. Me gustaría agendar una cita." class="whatsapp-float" target="_blank" rel="noopener noreferrer">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    <div class="whatsapp-widget">
+        <div class="whatsapp-message" id="wa-message">
+            <button class="close-wa" onclick="closeWAMessage()">×</button>
+            <p>¿Necesitas asesoría? Habla con un socio ahora.</p>
+        </div>
+        <a href="https://api.whatsapp.com/send?phone=5541771477&text=Buen día, me gustaría saber más acerca de sus servicios. Me gustaría agendar una cita." class="whatsapp-float" target="_blank" rel="noopener noreferrer">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+    <script>
+        function closeWAMessage() {
+            const message = document.getElementById('wa-message');
+            message.style.display = 'none';
+        }
+
+        // Opcional: Mostrar el mensaje después de 3 segundos de carga
+        window.onload = function () {
+            setTimeout(() => {
+                document.getElementById('wa-message').style.opacity = '1';
+            }, 3000);
+        };
+    </script>
+
 </body>
 
 </html>
